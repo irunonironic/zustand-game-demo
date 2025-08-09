@@ -1,0 +1,1 @@
+Implementation of a Tic-Tac-Toe game using React and Zustand ,features state management with history tracking and winner detection.
